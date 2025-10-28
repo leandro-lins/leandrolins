@@ -1,8 +1,8 @@
 ## Hi, I'm Leandro 👋  
 
 💻 I'm an IT professional with over 15 years of experience in infrastructure, support, and system monitoring.  
-🔧 Skilled in Windows Server, Active Directory, Zabbix, Grafana, and network management.  
-🛡️ Currently studying cybersecurity and cloud technologies.  
+🔧 Skilled in Windows Server, Active Directory, Zabbix, Grafana, Windows, Linux, Office365 and network management.  
+🛡️ Currently studying cybersecurity, programming languages and cloud technologies.  
 
 ---
 
